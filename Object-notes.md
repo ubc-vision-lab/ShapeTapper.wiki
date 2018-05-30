@@ -8,6 +8,9 @@ The end goal is to have a Scriptable Object asset which can determine the correc
 
 ## Breakup of objects into types
 
+Preliminary diagram:
+![](https://github.com/ubc-vision-lab/ShapeTapper/blob/ShapeTapperFlex/Shape%20Tapper%20UML%20Diagram.png)
+
 It's mostly a backend thing.
 
 ### `ExperimentConfig`

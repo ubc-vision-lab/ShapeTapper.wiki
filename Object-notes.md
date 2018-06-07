@@ -3,8 +3,21 @@
 
 From the configuration file, the experiment mode and prompt columns are now used together to determine the mode of each individual trial.
 
+### Goals:
 
-The end goal is to have a Scriptable Object asset which can determine the correct columns to read for the configuration file so that things _can_ be more flexible (though I feel as though that might be unnecessary at this time.
+- Have a Scriptable Object asset which can determine the correct columns to read for the configuration file (possibly unnecessary)
+- Set up individual objects so they depend only on the configuration file. To this effect:
+-- Scenes will be set up for each trial configuration
+-- Stimulus will fetch configuration information directly in order to determine its mode of operation
+
+Ultimately, this may mean that the configuration data structure will have to do a lot of assembly, but this may make the most sense. Alternatively, we can have the following `GameObject`s in the scene (names are approximate):
+
+- StimulusManager
+- FixationManager
+- PromptManager
+
+All of which are parents of their respective scenes. For each trial, the `TrialSetting` will determine the mode of operation.
+There will be lots of piping with `event`s to make sure everything works nicely.
 
 ## Breakup of objects into types
 

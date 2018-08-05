@@ -42,7 +42,10 @@ We can prompt for a button press or a letter, or not have a prompt at all.
 
 1. Fixation is presented
 1. Once either the onset time has passed, or any special condition (Eyelink, presentation of the target, etc) is satisfied, the stimuli will be presented
-1. A prompt will be shown if desired
+1. A secondary condition may be added, which will present any secondary stimuli
+1. A prompt will be shown if desired, to ask for input from a user
+1. Feedback can be given to the user in order to let them know if the trial was good or not.
+   1. If the trial was poor, the trial may terminate early and provide immediate feedback. Ideally, any problems will be identified in the program and made known.
 1. If the Trial is invalidated at any point, the Trial should be able to terminate and the trial configuration will be added to a pool of trials to be re-run. Regardless of the validity of data, the response times and tapping data for that trial will be recorded. Any bad trials will be indicated by a flag.
 1. Proceed to the next trial.
 
